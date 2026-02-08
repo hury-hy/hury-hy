@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>墨香书苑 · 中文小说网站</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <h1>墨香书苑</h1>
+        <nav>
+          <a href="#home">首页</a>
+          <a href="#categories">分类</a>
+          <a href="#ranking">榜单</a>
+          <a href="#reader">阅读器</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section id="home" class="hero container">
+        <div>
+          <p class="badge">今日推荐</p>
+          <h2>在城市与江湖之间，寻找属于你的故事</h2>
+          <p>
+            每天更新热门中文小说，覆盖玄幻、都市、仙侠、历史、言情等多个品类。
+            支持夜间阅读与字号调整，带来舒适沉浸式阅读体验。
+          </p>
+          <button id="startReadBtn">开始阅读</button>
+        </div>
+        <div class="hero-card">
+          <p>🔥 热门连载</p>
+          <h3>《长夜问剑》</h3>
+          <p>作者：青石</p>
+          <p>更新至：第 128 章 · 剑渡天河</p>
+        </div>
+      </section>
+
+      <section id="categories" class="container section">
+        <h2>小说分类</h2>
+        <div class="grid" id="categoryGrid"></div>
+      </section>
+
+      <section id="ranking" class="container section">
+        <h2>热榜 Top 5</h2>
+        <ol id="rankingList" class="ranking-list"></ol>
+      </section>
+
+      <section id="reader" class="container section">
+        <h2>在线阅读器</h2>
+        <div class="reader-toolbar">
+          <label>
+            章节
+            <select id="chapterSelect"></select>
+          </label>
+          <label>
+            字号
+            <input id="fontSizeInput" type="range" min="16" max="28" value="18" />
+          </label>
+          <button id="themeToggleBtn">切换夜间模式</button>
+        </div>
+        <article id="readerContent" class="reader-content"></article>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© 2026 墨香书苑 · 让阅读更有温度</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
