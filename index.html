@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>物理动态粒子乐园</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="layout">
+    <section class="panel">
+      <h1>物理动态粒子乐园</h1>
+      <p>点击或拖动鼠标可以发射彩色小球，小球会受重力、阻尼和边界碰撞影响。</p>
+      <div class="controls">
+        <label>
+          重力
+          <input id="gravity" type="range" min="0.05" max="1.2" step="0.05" value="0.45" />
+        </label>
+        <label>
+          弹性
+          <input id="bounce" type="range" min="0.5" max="0.98" step="0.01" value="0.82" />
+        </label>
+        <label>
+          轨迹
+          <input id="trail" type="checkbox" checked />
+        </label>
+      </div>
+      <button id="reset">清空画面</button>
+    </section>
+    <canvas id="world" aria-label="物理粒子模拟画布"></canvas>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
